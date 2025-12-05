@@ -1,0 +1,87 @@
+import React from "react";
+
+export default function OrderConfirmation() {
+  return (
+    <div className="min-h-screen bg-gray-50 p-4 flex justify-center items-start">
+      <div className="w-full max-w-2xl bg-white rounded-2xl shadow p-6 space-y-6">
+        {/* Success Header */}
+        <div className="text-center space-y-2">
+          <div className="mx-auto w-16 h-16 rounded-full bg-green-100 flex items-center justify-center">
+            <span className="text-green-600 text-4xl">✓</span>
+          </div>
+          <h1 className="text-2xl font-bold text-gray-900">Thank you, your order has been placed!</h1>
+          <p className="text-gray-600 text-sm">
+            A confirmation has been sent to your email and WhatsApp.
+          </p>
+        </div>
+
+        {/* Order Summary */}
+        <div className="bg-gray-50 p-4 rounded-xl space-y-3">
+          <h2 className="font-semibold text-gray-800 text-lg">Order Summary</h2>
+          <div className="text-sm text-gray-700 space-y-1">
+            <p><strong>Order Number:</strong> MAK-ORD-2025-0143</p>
+            <p><strong>Order Date:</strong> 05 Dec 2025</p>
+            <p><strong>Payment Method:</strong> M-Pesa STK Push</p>
+            <p>
+              <strong>Payment Status:</strong>{" "}
+              <span className="text-green-600 font-semibold">Paid</span>
+            </p>
+          </div>
+
+          {/* Items */}
+          <div className="pt-3">
+            <h3 className="font-medium text-gray-800 text-md mb-2">Items Purchased</h3>
+            <div className="text-sm text-gray-700 space-y-2">
+              <div className="flex justify-between border-b pb-1">
+                <span>iPhone 12 – 64GB (New)</span>
+                <span>KES 55,000</span>
+              </div>
+              <div className="flex justify-between border-b pb-1">
+                <span>iPhone XR – 128GB (Ex-UK)</span>
+                <span>KES 28,000</span>
+              </div>
+              <div className="flex justify-between font-semibold text-gray-900 pt-2">
+                <span>Total</span>
+                <span>KES 83,000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Delivery Details */}
+        <div className="bg-gray-50 p-4 rounded-xl space-y-2">
+          <h2 className="font-semibold text-gray-800 text-lg">Delivery Details</h2>
+          <div className="text-sm text-gray-700 space-y-1">
+            <p><strong>Customer Name:</strong> John Mwangi</p>
+            <p><strong>Phone:</strong> 0700-000-000</p>
+            <p><strong>Delivery Method:</strong> Standard Delivery (2–5 days)</p>
+            <p><strong>Address:</strong> Hse 14, Kitengela Milimani</p>
+          </div>
+          <p className="text-xs text-gray-500 italic">
+            You will receive delivery updates via WhatsApp.
+          </p>
+        </div>
+
+        {/* What Happens Next */}
+        <div className="space-y-3">
+          <h2 className="font-semibold text-gray-800 text-lg">What Happens Next</h2>
+          <div className="space-y-2 text-sm text-gray-700">
+            <p>1️⃣ <strong>Order Received</strong> – We are verifying your payment.</p>
+            <p>2️⃣ <strong>Processing</strong> – Preparing your items for dispatch.</p>
+            <p>3️⃣ <strong>On the Way</strong> – Rider will contact you on delivery.</p>
+          </div>
+        </div>
+
+        {/* Buttons */}
+        <div className="flex gap-3 pt-2">
+          <button className="flex-1 bg-blue-600 text-white py-3 rounded-xl font-semibold shadow hover:bg-blue-700">
+            Track Order
+          </button>
+          <button className="flex-1 border border-gray-400 py-3 rounded-xl font-semibold text-gray-700 hover:bg-gray-100">
+            Continue Shopping
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
